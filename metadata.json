@@ -1,0 +1,6 @@
+{
+  "name": "MarketWay",
+  "description": "Navegação inteligente dentro do supermercado com mapa interno, lista de compras e rota otimizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
